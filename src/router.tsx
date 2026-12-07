@@ -5,10 +5,10 @@ import Footer from './components/Footer'
 import HomeNew from './pages/HomeNew'
 import TeamNew from './pages/TeamNew'
 import Events from './pages/Events'
-import Gallery from './pages/Gallery'
 import Register from './pages/Register'
 import Achievements from './pages/Achievements'
 import VerticalDetailPage from './pages/VerticalDetailPage'
+import VerticalShowcasePage from './pages/VerticalShowcasePage'
 
 const root = createRootRoute({
   component: () => (
@@ -27,9 +27,12 @@ const routeTree = root.addChildren([
   page('/our-team', TeamNew),
   page('/events', Events),
   registerRoute,
-  page('/gallery', Gallery),
   page('/achievements', Achievements),
   verticalRoute,
+  page('/sde', () => <VerticalShowcasePage id="sde" />),
+  page('/esp', () => <VerticalShowcasePage id="esp" />),
+  page('/ai-ml', () => <VerticalShowcasePage id="ai-ml" />),
+  page('/creatives', () => <VerticalShowcasePage id="creatives" />),
 ])
 
 export const router = createRouter({ routeTree, scrollRestoration: true })

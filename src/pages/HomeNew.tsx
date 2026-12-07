@@ -1,7 +1,7 @@
 import usePageMeta from '../components/usePageMeta'
 import Section from '../components/Section'
 import SocialLinks from '../components/SocialLinks'
-import VerticalNav from '../components/VerticalNav'
+import Verticals from '../components/Verticals'
 import { site } from '../data/site'
 import waterColor from '../assets/waterColor.png'
 import leaf from '../assets/leaf.png'
@@ -64,9 +64,9 @@ export default function HomeNew() {
         </div>
       </section>
 
-      {/* Scroll-triggered Vertical Navigation */}
-      <div id="verticals" className="relative overflow-hidden">
-        <VerticalNav />
+      {/* Verticals Showcase */}
+      <div className="relative">
+        <Verticals id="verticals" />
       </div>
 
       {/* About Us Section */}

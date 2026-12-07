@@ -15,7 +15,6 @@ export const site = {
     { to: '/', label: 'Home' },
     { to: '/our-team', label: 'Our Team' },
     { to: '/events', label: 'Events' },
-    { to: '/gallery', label: 'Gallery' },
     { label: 'Achievements', to: '/achievements' },
   ] as const,
 }
